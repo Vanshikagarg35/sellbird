@@ -7,7 +7,7 @@
 - **Technical documentation:** [local_agent/docs/TECHNICAL_DOCUMENTATION.md](local_agent/docs/TECHNICAL_DOCUMENTATION.md)
 - **Cost, licences and known limitations:** [local_agent/docs/COST_AND_DEPENDENCIES.md](local_agent/docs/COST_AND_DEPENDENCIES.md)
 - **Test evidence** (screenshots, local model logs, sample outputs): [local_agent/docs/test_evidence/](local_agent/docs/test_evidence/)
-- **Live URL:** not deployed, the app runs locally (setup steps in the local_agent README)
+- **Live URL:** https://sellbird-local-agent.onrender.com (dashboard on Render free plan, first load can take about a minute). The free plan has only 512 MB RAM, so Ollama + Qwen3 can't run there and AI features show as paused. The full AI workflow is shown in the demo video, or run it locally (setup steps in the local_agent README)
 
 Below is the original README of the project.
 

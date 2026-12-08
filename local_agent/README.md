@@ -6,6 +6,8 @@ The original Harvey code uses Claude Code CLI or Codex for the AI part, so I did
 
 **Demo video:** https://drive.google.com/file/d/1k2TDKq6ltN5FmSoKrzijHBA2Lim1Oqh1/view?usp=sharing
 
+**Live URL:** https://sellbird-local-agent.onrender.com (dashboard only. Render free plan has 512 MB RAM and the Qwen3 model needs more, so AI features show as paused there. Run locally for the full workflow.)
+
 ## What it does
 
 - Add multiple products (example: TaskNest has 2 products - BookEasy and StockSaathi)
